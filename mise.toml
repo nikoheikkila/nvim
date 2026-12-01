@@ -20,7 +20,7 @@ task = "3.54.0"
 lefthook = "2.2.4"
 
 # The editor under test, plus ripgrep for the search & replace and picker specs.
-neovim = "0.12.6"
+neovim = "0.12.7"
 ripgrep = "16.0.0"
 
 stylua = "2.6.0"
