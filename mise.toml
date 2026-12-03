@@ -36,7 +36,7 @@ vale = "3.29.0"
 # Node runs the npm-based tools below; mise installs it before them.
 node = "26.14.0"
 markdownlint-cli2 = "0.24.2"
-prettier = "3.10.1"
+prettier = "3.10.2"
 
 # One Lua for both busted suites, and it has to be 5.1: the integration suite
 # runs busted inside Neovim's LuaJIT, which speaks the 5.1 ABI, so busted's C
