@@ -41,7 +41,7 @@ jobs:
       # Installs everything in mise.toml rather than a per-job subset, so no
       # job's tool list can drift from it.
       - name: Install tools
-        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
 
       - name: Lint
         run: task lint
@@ -67,7 +67,7 @@ jobs:
           sudo apt-get install -y libreadline-dev libncurses-dev
 
       - name: Install tools
-        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
 
       - name: Unit tests
         run: task test:unit
@@ -99,7 +99,7 @@ jobs:
       # Includes markdownlint-cli2, which the lint spec's functional path needs;
       # the last step hides it again to cover the missing-binary guard path.
       - name: Install tools
-        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
 
       # The suite loads the real config: stdpath("config") must resolve to
       # this checkout, and the lazy-lock.json plugins must exist on disk.
@@ -250,7 +250,7 @@ jobs:
         uses: ./.github/actions/download-release-package # zizmor: ignore[self-repository] local composite action in this repo, not a third-party ref
 
       - name: Install Neovim
-        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           install_args: neovim
 
