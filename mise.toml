@@ -31,7 +31,7 @@ shellcheck = "0.12.0"
 # The maintained actionlint fork; it ships only a `jactionlint` executable.
 jactionlint = "v2.7.1"
 zizmor = "1.33.1"
-vale = "3.30.0"
+vale = "3.31.0"
 
 # Node runs the npm-based tools below; mise installs it before them.
 node = "26.15.0"
