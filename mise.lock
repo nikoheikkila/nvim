@@ -177,10 +177,10 @@ checksum = "sha256:2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695
 url = "https://www.lua.org/ftp/lua-5.1.5.tar.gz"
 
 [[tools.markdownlint-cli2]]
-version = "0.24.2"
-aube = { path = ".mise/locks/markdownlint-cli2/0.24.2", digest = "sha256:db093e2bac71e1c526358d67e3105d4d68674de1f8a7ab8d2150ca4489f89451" }
+version = "0.25.0"
+aube = { path = ".mise/locks/markdownlint-cli2/0.25.0", digest = "sha256:5361336908a187a331ce3da0d66fe3172248cc148b0f3ae9427fadecf4838f21" }
 backend = "npm:markdownlint-cli2"
-specifiers = ["0.24.2"]
+specifiers = ["0.25.0"]
 
 [[tools.neovim]]
 version = "0.13.0"
