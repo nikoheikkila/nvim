@@ -35,7 +35,7 @@ vale = "3.33.1"
 
 # Node runs the npm-based tools below; mise installs it before them.
 node = "26.15.1"
-markdownlint-cli2 = "0.24.2"
+markdownlint-cli2 = "0.25.0"
 prettier = "3.10.3"
 
 # One Lua for both busted suites, and it has to be 5.1: the integration suite
