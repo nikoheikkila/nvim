@@ -25,7 +25,7 @@ install yourself are mise and a C toolchain, because mise builds Lua from source
 | [selene](https://github.com/Kampfkarren/selene)                       | Lua linter                                                                |
 | [StyLua](https://github.com/JohnnyMorganz/StyLua)                     | Lua formatter (checked in CI — formatting drift fails `lint`)             |
 | shellcheck                                                            | Shell-script linter                                                       |
-| [jactionlint](https://github.com/jdx/jactionlint)                     | GitHub Actions workflow linter (maintained actionlint fork)               |
+| [arbitre](https://github.com/jdx/arbitre)                             | GitHub Actions workflow linter                                            |
 | [zizmor](https://github.com/zizmorcore/zizmor)                        | GitHub Actions security linter                                            |
 | [Vale](https://vale.sh/)                                              | Prose linter; `task vale:sync` fetches its styles                         |
 | `markdownlint-cli2`                                                   | Markdown linter (also used by the live-linting feature)                   |
@@ -91,7 +91,7 @@ User-facing documentation lives under [`docs/`](docs/) and ships with each relea
 
 | Command                 | What it does                                                                       |
 | ----------------------- | ---------------------------------------------------------------------------------- |
-| `task lint`             | selene + `stylua --check` + markdownlint-cli2 + shellcheck + jactionlint + zizmor  |
+| `task lint`             | selene + `stylua --check` + markdownlint-cli2 + shellcheck + arbitre + zizmor      |
 | `task format`           | StyLua + `markdownlint-cli2 --fix`                                                 |
 | `task test`             | The whole pipeline: unit, then integration, then package                           |
 | `task test:unit`        | Pure-Lua specs for `lua/lib/` (no Neovim involved)                                 |

@@ -16,7 +16,7 @@ const selene = (path) => run`selene ${path}`;
 const stylua = (path) => run`stylua --check ${path}`;
 const markdownLint = (path) => run`markdownlint-cli2 ${path}`;
 const shellCheck = (path) => run`shellcheck ${path}`;
-const actionlint = (path) => run`jactionlint ${path}`;
+const arbitre = (path) => run`arbitre ${path}`;
 const zizmor = (path) => run`zizmor --persona auditor ${path}`;
 
 // Each check emits machine-readable output: JSON where the tool supports it,
@@ -41,7 +41,7 @@ if (
   ["yml", "yaml"].includes(ext) &&
   path.dirname(filePath).includes(".github/workflows")
 ) {
-  checks.push(actionlint(filePath));
+  checks.push(arbitre(filePath));
   checks.push(zizmor(filePath));
 }
 

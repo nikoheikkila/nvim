@@ -103,12 +103,12 @@ tasks:
     sources:
       - .github/**/*.yml
     cmds:
-      - task: actionlint
+      - task: arbitre
       - task: zizmor
 
-  actionlint:
-    desc: Run jactionlint, the maintained actionlint fork
-    cmd: jactionlint
+  arbitre:
+    desc: Run arbitre, the GitHub Actions workflow linter
+    cmd: arbitre
 
   zizmor:
     desc: Run zizmor
